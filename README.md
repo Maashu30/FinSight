@@ -1,12 +1,30 @@
-# FinSight — AI-Powered Personal Finance Platform
+# FinSight — AI-Powered Personal Finance & ML Analytics Platform
 
-FinSight is a full-stack personal finance and analytics platform built with a microservices architecture. It combines a Django REST API, a FastAPI Machine Learning microservice, and an obsidian-dark React dashboard to track cash flow, manage investments, forecast expenses, and flag spending anomalies.
+**FinSight** is a AI personal finance and wealth analytics platform built with **React**, **Django**, and **FastAPI**. It combines clean transaction and investment tracking with machine learning models for expense forecasting, anomaly detection, and 50/30/20 budget recommendations.
 
-## Architecture
+---
 
-```text
-React + Vite (Port 5173)  ──►  Django REST + JWT (Port 8000)  ──►  FastAPI ML Service (Port 8001)
-   Chart.js / jsPDF                 SQLite Database                Scikit-learn (LR & Isolation Forest)
+## Key Features
+
+- **Interactive Financial Dashboard:** Real-time overview of Net Balance, Total Income, Total Expense, Savings Rate, and category breakdowns powered by Chart.js.
+- **ML Expense Forecasting:** Uses Linear Regression (via a dedicated FastAPI microservice) to analyze 6-month spending history and predict next month's expenses.
+- **Anomaly Detection:** Flags unusual or outlier transactions automatically using an **Isolation Forest** model.
+- **Investment Portfolio Tracker:** Track stocks, mutual funds, ETFs, fixed deposits, and crypto with live return calculations.
+- **Smart 50/30/20 Budget Engine:** Generates personalized monthly allocation targets (Needs, Wants, Savings) based on your income.
+- **One-Click PDF Reports:** Export a formatted financial intelligence report including KPIs, flagged anomalies, and recent transactions using `jsPDF`.
+- **JWT Authentication:** Secure Sign Up and Sign In flow with per-user isolated financial data.
+
+---
+
+## Tech Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Frontend** | React (Vite), Chart.js, Lucide Icons, Axios, jsPDF |
+| **Backend API** | Django, Django REST Framework, SimpleJWT, SQLite |
+| **ML Microservice** | FastAPI, scikit-learn (Linear Regression & Isolation Forest), Pandas |
+
+---
 
 ## Screenshots
 
@@ -25,9 +43,11 @@ React + Vite (Port 5173)  ──►  Django REST + JWT (Port 8000)  ──►  F
 ### Exported PDF Financial Report
 ![FinSight Report](assets/FinSight_Report.png)
 
-## Roadmap & Planned Enhancements
+---
 
-- [ ] **Bank Statement Importer (CSV / PDF):** Automated parsing of monthly bank and UPI statements using `pandas` / `pdfplumber` with auto-categorization to populate transactions, net balance, and ML forecasts in one click.
-- [ ] **Setu Account Aggregator (AA) Integration:** Simulated real-world Indian bank-linking flow using the RBI-compliant Account Aggregator framework (OTP consent flow → automated balance & transaction fetch via Setu Sandbox).
-- [ ] **Gmail Transaction Alert Sync:** Optional OAuth integration with the Gmail API to parse automated bank/UPI debit and credit alert emails into FinSight in real time.
-- [ ] **Cloud Deployment:** Production hosting on Vercel (React) and Render (Django + FastAPI + PostgreSQL).
+## Running Locally
+
+### 1. Clone the Repository
+```bash
+git clone [https://github.com/Maashu30/FinSight.git](https://github.com/Maashu30/FinSight.git)
+cd FinSight
