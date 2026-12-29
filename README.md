@@ -51,3 +51,12 @@
 ```bash
 git clone [https://github.com/Maashu30/FinSight.git](https://github.com/Maashu30/FinSight.git)
 cd FinSight
+
+## Live Demo
+
+- **Web App:** [https://fin-sight-navy-omega.vercel.app/](https://fin-sight-navy-omega.vercel.app/)
+- **Backend API:** `https://finsight-backend-63zt.onrender.com`
+- **ML Microservice:** `https://finsight-ml-5bqu.onrender.com`
+
+> **Demo Credentials:** Username: `demo` | Password: `Demo@1234`  
+> *(Note: Hosted on Render's free tier — the first request may take ~30–50 seconds while the backend wakes up.)*
